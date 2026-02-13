@@ -1,0 +1,22 @@
+img {
+    height: 10em;
+}
+#cuadricula {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr); 
+            gap: 10px;
+            margin-top: 20px;
+        }
+        #cuadricula img {
+            width: 100px; 
+            height: 100px;
+            object-fit: cover;
+            cursor: pointer;
+            border: 2px solid #ccc;
+        }
+        #personaje-objetivo {
+            text-align: center;
+            margin-bottom: 20px;
+            border: 2px solid gold;
+            padding: 10px;
+        }
